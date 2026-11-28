@@ -1,0 +1,130 @@
+
+.portfolio-page {
+  background-color: #f8f3ed;
+  min-height: 100vh;
+  padding: 60px 10%;
+  color: #493d3b;
+}
+
+.page-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.page-header h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 48px;
+  margin: 15px 0;
+}
+
+.page-header h1 span {
+  color: #b87985;
+}
+
+.page-header p {
+  color: #746b67;
+  line-height: 1.7;
+}
+
+.intro-label {
+  color: #b87985;
+  letter-spacing: 3px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.resume-section {
+  margin-bottom: 50px;
+}
+
+.resume-section h2 {
+  font-family: 'Playfair Display', serif;
+  color: #725b58;
+  font-size: 30px;
+  margin-bottom: 20px;
+}
+
+.resume-card {
+  background-color: #fffaf6;
+  border: 1px solid #eadbd5;
+  border-radius: 10px;
+  padding: 25px;
+  margin-bottom: 18px;
+  line-height: 1.8;
+}
+
+.resume-card h3 {
+  color: #b87985;
+  margin-top: 0;
+  font-size: 19px;
+}
+
+.resume-card p,
+.resume-card li {
+  color: #746b67;
+}
+
+.resume-date,
+.technology {
+  font-size: 14px;
+  color: #b87985 !important;
+}
+
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.skills-list span {
+  background-color: #ead8d7;
+  color: #725b58;
+  padding: 10px 18px;
+  border-radius: 20px;
+  font-size: 14px;
+}
+
+.resume-download {
+  text-align: center;
+  padding: 30px 0;
+}
+
+.primary-button {
+  display: inline-block;
+  background-color: #b87985;
+  color: white;
+  text-decoration: none;
+  padding: 14px 28px;
+  border-radius: 5px;
+}
+
+@media (max-width: 768px) {
+  .portfolio-page {
+    padding: 40px 6%;
+  }
+
+  .page-header h1 {
+    font-size: 36px;
+  }
+
+  .resume-section h2 {
+    font-size: 25px;
+  }
+}
+
+.resume-download {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  padding: 30px 0;
+}
+
+.secondary-button {
+  display: inline-block;
+  border: 1px solid #b87985;
+  color: #b87985;
+  text-decoration: none;
+  padding: 14px 28px;
+  border-radius: 5px;
+}
