@@ -1,7 +1,7 @@
 ## Your Info:
 
-Matric Number:  
-Name:
+Matric Number: 300206
+Name: Nor Fitriyani Binti Zainol Abidin
 
 ## Objective
 
